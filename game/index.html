@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DUSTLINE 33 — Erg Chebbi Dunes Rally</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #1a1206; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { display: block; width: 1280px; height: 480px; max-width: 100vw; }
+  #help { position: fixed; left: 12px; bottom: 10px; color: #d9a066;
+    font: 13px system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"></canvas>
+<div id="help">DUSTLINE 33 — drive with ↑ ↓ ← → or WASD. ?shot=cover|duel|pit|finish renders one moment.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
